@@ -1,0 +1,6 @@
+{
+  "name": "Cantilever Tracker",
+  "description": "Precision video tracker for cantilever ruler tip displacement versus time with Google Colab Python notebook export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
